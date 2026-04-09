@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drawing App</title>
+
+  <!-- CSS LINK -->
+  <link rel="stylesheet" href="styled.css">
+</head>
+<body>
+
+  <h1>drawing app</h1>
+  <p>click and drag to draw.</p>
+
+  <!-- OPTIONAL CONTROLS -->
+  <div class="controls">
+    <label>
+      Color:
+      <input type="color" id="colorPicker" value="#000000">
+    </label>
+
+    <label>
+      Brush Size:
+      <input type="range" id="brushSize" min="1" max="20" value="5">
+    </label>
+
+    <button id="clearBtn">Clear</button>
+    <button id="saveBtn">Save Drawing</button>
+  </div>
+
+  <!-- CANVAS -->
+  <canvas id="canvas"></canvas>
+
+  <!-- JS LINK -->
+  <script src="scriptd.js"></script>
+</body>
+</html>
